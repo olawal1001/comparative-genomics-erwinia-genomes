@@ -1,0 +1,7 @@
+# Reference database (typically queried with DIAMOND/BLAST); record DB release/version in envs/README.md
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - diamond

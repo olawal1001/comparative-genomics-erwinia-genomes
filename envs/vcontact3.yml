@@ -1,0 +1,8 @@
+name: vcontact3
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python
+  # If vConTACT3 was installed via pip or container/Apptainer, document that in envs/README.md
