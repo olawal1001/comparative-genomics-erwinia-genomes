@@ -1,4 +1,5 @@
-# Erwinia Defense Systems & MGEs
+# Effects of Antiphage Defense Systems on Mobile Genetic Elements Present in Erwinia<img width="468" height="61" alt="image" src="https://github.com/user-attachments/assets/4e74823c-f085-40be-9bfd-138d44f8d1dd" />
+
 
 Comparative genomics workflow for *Erwinia* assemblies (`ncbi_dataset/data/GCA_*`), pairing genome quality control, anti-phage defense profiling, plasmid and mobile genetic element (MGE) characterization, viral/phage clustering, and downstream R analysis.
 
