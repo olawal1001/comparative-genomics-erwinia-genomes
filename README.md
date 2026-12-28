@@ -7,6 +7,13 @@ Comparative genomics workflow for *Erwinia* assemblies (`ncbi_dataset/data/GCA_*
 
 ![Workflow](doc/workflow%20diagram.jpeg)
 
+## Key Insights
+
+1. Antiphage defense systems in *Erwinia* spp. are associated with reduced infection rates by bacteriophages.
+2. Defense systems display a potential broad-spectrum restriction across multiple mobile genetic element types, not limited to bacteriophages.
+3. Mobile genetic elements (e.g., plasmids) can carry plant virulence factors and pathogenicity traits.
+4. The presence of defense systems in *Erwinia* spp. does not reduce the occurrence of pathogenicity-associated genes in *Erwinia* genomes.
+
 ## Roadmap at a Glance
 
 | Stage | Track | Tool / Step | Role in Workflow | Script | Key Outputs |
