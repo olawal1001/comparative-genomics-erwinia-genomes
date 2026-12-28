@@ -46,13 +46,14 @@ erwinia-defense-systems-mge/
 ├── results/
 └── ncbi_dataset/data/
 
- ## Key Insights
+
+
+
+### Key Insights
  1. Antiphage defense systems in Erwinia spp. are associated with reduced infection rates by bacteriophages
  2. Defense systems display a potential broad-spectrum restriction across multiple mobile genetic element types, not limited to bacteriophages
  3. Mobile genetic elements, e.g., plasmids,  can carry plant virulence factors and pathogenicity traits
  4. Defense systems presence in Erwinia spp.  does not reduce the occurrence of pathogenicity-associated genes in Erwinia genomes 
-
-
 
 
 
